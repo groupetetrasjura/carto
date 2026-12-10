@@ -7,8 +7,8 @@ export enum TransportType {
 
 export type Zone =
   | "Massacre"
-    "Risoux"
-    "Risol"
+  | "Risoux"
+  | "Risol"
   | "Bois de Bans-Arobiers"
   | "Haute Joux"
   | "Combe Noire";
