@@ -17,6 +17,10 @@
 { "type": "Feature", "properties": { "fid": null }, "geometry": { "type": "Point", "coordinates": [ 6.045275523398868, 46.421565756143842 ] } },
 { "type": "Feature", "properties": { "fid": null }, "geometry": { "type": "Point", "coordinates": [ 6.093426618936641, 46.533633143841207 ] } },
 { "type": "Feature", "properties": { "fid": null }, "geometry": { "type": "Point", "coordinates": [ 6.116548348699363, 46.713708419756109 ] } },
-{ "type": "Feature", "properties": { "fid": null }, "geometry": { "type": "Point", "coordinates": [ 6.194159540456948, 46.762963551097741 ] } }
+{ "type": "Feature", "properties": { "fid": null }, "geometry": { "type": "Point", "coordinates": [ 6.194159540456948, 46.762963551097741 ] } },
+{"type":"Feature","properties":{"fid":null},"geometry":{"type":"Point","coordinates":[6.176736519095333,46.631914771501222]}},
+{"type":"Feature","properties":{"fid":null},"geometry":{"type":"Point","coordinates":[6.19225134995071,46.644253970154068]}},
+{"type":"Feature","properties":{"fid":null},"geometry":{"type":"Point","coordinates":[6.225740432758109,46.655648718767146]}},
+{"type":"Feature","properties":{"fid":null},"geometry":{"type":"Point","coordinates":[6.157091422759827,46.609633140883162]}}
 ]
 }
