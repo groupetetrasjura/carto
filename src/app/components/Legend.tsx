@@ -326,7 +326,7 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                     />
                   </svg>
                   <span style={{ marginLeft: 10 }}>
-                    {`Arrêté Préfectoral de Protection de Biotope "Forêts d'altitude du Haut-Jura"`}
+                    {`Arrêtés Préfectoraux de Protection de Biotope "Forêts d'altitude" (Haut-Jura & Haut-Doubs)`}
                   </span>
                 </div>
               </Box>

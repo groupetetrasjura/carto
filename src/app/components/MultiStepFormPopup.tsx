@@ -209,8 +209,9 @@ const MultiStepFormPopup: React.FC<{ onClose: () => void }> = ({ onClose }) => {
 
   const zones: { name: Zone; city: string }[] = [
     { name: "Massacre", city: "Lajoux, Les Rousses" },
-    { name: "Bois de Bans-Arobiers", city: "Longchaumois, Les Rousses" },
     { name: "Risoux", city: "Les Rousses, Bois-d'Amont, Bellefontaine" },
+    { name: "Risol", city: "Chapelle-des-Bois, Chaux-Neuve, Mouthe, Pontarlier" },
+    { name: "Bois de Bans-Arobiers", city: "Longchaumois, Les Rousses" },
     { name: "Haute Joux", city: "Mignovillard, Pontarlier, Champagnole" },
     { name: "Combe Noire", city: "Mignovillard, Pontarlier, Champagnole" },
   ];

@@ -55,7 +55,10 @@ export const stateCreator: StateCreator<MapFiltersState> = (set) => ({
       set({ maptilerMapIds: mapIds }),
     setActiveMapBackground: (background: MapBackground) =>
       set({ activeMapBackground: background }),
-    clearMapFilters: () => set(initialMapFiltersState),
+    clearMapFilters: () => set((state) => ({
+      ...initialMapFiltersState,
+      maptilerMapIds: state.maptilerMapIds,
+    })),
   },
 });
 
@@ -79,7 +82,8 @@ export const useMaptilerMapId = () =>
           return state.maptilerMapIds?.streets || "streets-v2";
         case MapBackground.OUTDOOR:
           return state.maptilerMapIds?.outdoor || "outdoor-v2";
-        case MapBackground.LANDSCAPE || MapBackground.DYNAMIC:
+        case MapBackground.LANDSCAPE:   // pas d'instruction : on passe au case suivant ; Normal parce que switch d'échelle est géré dans page.tsx
+        case MapBackground.DYNAMIC:
           return state.maptilerMapIds?.landscape || "landscape";
         case MapBackground.IGN:
           return null;

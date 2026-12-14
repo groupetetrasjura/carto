@@ -100,7 +100,7 @@ function CustomAttribution() {
           }}
         >
           <span style={{ fontSize: "10px", whiteSpace: "nowrap" }}>
-          {" "}© Groupe Tétras Jura, IGN, MapTiler, OpenStreetMap contributors
+          {" "}© Groupe Tétras Jura, IGN, ENJ SnowMap, DRÉAL BFC, MapTiler, OpenStreetMap
           </span>
           <button
             style={{
