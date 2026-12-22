@@ -344,10 +344,10 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                     <rect
                       width="24"
                       height="24"
-                      fill="#009366"
-                      stroke="#009366"
+                      fill="#009353"
+                      stroke="#009353"
                       strokeWidth={3}
-                      fillOpacity={0.4}
+                      fillOpacity={0.6}
                     />
                   </svg>
                   <span style={{ marginLeft: 10 }}>
