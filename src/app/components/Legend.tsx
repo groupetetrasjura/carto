@@ -347,7 +347,7 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                       fill="#009353"
                       stroke="#009353"
                       strokeWidth={3}
-                      fillOpacity={0.6}
+                      fillOpacity={0.8}
                     />
                   </svg>
                   <span style={{ marginLeft: 10 }}>
@@ -412,20 +412,20 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                     <rect
                       width="24"
                       height="24"
-                      fill="#98FB98"
-                      stroke="#98FB98"
+                      fill="#000000"
+                      stroke="#000000"
                       strokeWidth={3}
-                      fillOpacity={0.6}
+                      fillOpacity={0.2}
                     />
                   </svg>
                   <span style={{ marginLeft: 10 }}>
-                    Espaces Naturels Sensibles
+                    Réserves Naturelles Régionales
                   </span>
                 </div>
                 <IconButton
-                  onClick={() => toggleLayer("protected-areas-source", "ENS")}
+                  onClick={() => toggleLayer("protected-areas-source", "RNR")}
                 >
-                  {layersVisibility["protected-areas-source"].ENS ? (
+                  {layersVisibility["protected-areas-source"].RNR ? (
                     <VisibilityIcon className="w-5 h-5 text-green-500" />
                   ) : (
                     <VisibilityOffIcon className="w-5 h-5 text-red-500" />
@@ -446,20 +446,20 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                     <rect
                       width="24"
                       height="24"
-                      fill="#000000"
-                      stroke="#000000"
+                      fill="#98FB98"
+                      stroke="#98FB98"
                       strokeWidth={3}
-                      fillOpacity={0.2}
+                      fillOpacity={0.6}
                     />
                   </svg>
                   <span style={{ marginLeft: 10 }}>
-                    Réserves Naturelles Régionales
+                    Espaces Naturels Sensibles
                   </span>
                 </div>
                 <IconButton
-                  onClick={() => toggleLayer("protected-areas-source", "RNR")}
+                  onClick={() => toggleLayer("protected-areas-source", "ENS")}
                 >
-                  {layersVisibility["protected-areas-source"].RNR ? (
+                  {layersVisibility["protected-areas-source"].ENS ? (
                     <VisibilityIcon className="w-5 h-5 text-green-500" />
                   ) : (
                     <VisibilityOffIcon className="w-5 h-5 text-red-500" />
