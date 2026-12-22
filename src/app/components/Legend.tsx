@@ -331,6 +331,40 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                 </div>
               </Box>
 
+              <Box
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  marginBottom: "3px",
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center" }}>
+                  <svg width="24" height="24" style={{ flexShrink: 0 }}>
+                    <rect
+                      width="24"
+                      height="24"
+                      fill="#009353"
+                      stroke="#009353"
+                      strokeWidth={3}
+                      fillOpacity={0.8}
+                    />
+                  </svg>
+                  <span style={{ marginLeft: 10 }}>
+                    {`Zones cœur de l'APPB Forêts d'altitude du Haut-Doubs`}
+                  </span>
+                </div>
+                <IconButton
+                  onClick={() => toggleLayer("appb-core-zones-source")}
+                >
+                  {layersVisibility["appb-core-zones-source"] ? (
+                    <VisibilityIcon className="w-5 h-5 text-green-500" />
+                  ) : (
+                    <VisibilityOffIcon className="w-5 h-5 text-red-500" />
+                  )}
+                </IconButton>
+              </Box>
+
               <Box>
                 <Box
                   style={{
@@ -345,10 +379,10 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                       <rect
                         width="24"
                         height="24"
-                        fill="#009366"
-                        stroke="#009366"
+                        fill="#004b35"
+                        stroke="#004b35"
                         strokeWidth={3}
-                        fillOpacity={0.4}
+                        fillOpacity={0.5}
                       />
                     </svg>
                     <span style={{ marginLeft: 10 }}>
@@ -363,109 +397,6 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                     )}
                   </IconButton>
                 </Box>
-              </Box>
-
-              <Box
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "space-between",
-                  marginBottom: "3px",
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center" }}>
-                  <svg width="24" height="24" style={{ flexShrink: 0 }}>
-                    <rect
-                      width="24"
-                      height="24"
-                      fill="#98FB98"
-                      stroke="#98FB98"
-                      strokeWidth={3}
-                      fillOpacity={0.6}
-                    />
-                  </svg>
-                  <span style={{ marginLeft: 10 }}>
-                    Espaces Naturels Sensibles
-                  </span>
-                </div>
-                <IconButton
-                  onClick={() => toggleLayer("protected-areas-source", "ENS")}
-                >
-                  {layersVisibility["protected-areas-source"].ENS ? (
-                    <VisibilityIcon className="w-5 h-5 text-green-500" />
-                  ) : (
-                    <VisibilityOffIcon className="w-5 h-5 text-red-500" />
-                  )}
-                </IconButton>
-              </Box>
-
-              <Box
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "space-between",
-                  marginBottom: "3px",
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center" }}>
-                  <svg width="24" height="24" style={{ flexShrink: 0 }}>
-                    <rect
-                      width="24"
-                      height="24"
-                      fill="#000000"
-                      stroke="#000000"
-                      strokeWidth={3}
-                      fillOpacity={0.2}
-                    />
-                  </svg>
-                  <span style={{ marginLeft: 10 }}>
-                    Réserves Naturelles Régionales
-                  </span>
-                </div>
-                <IconButton
-                  onClick={() => toggleLayer("protected-areas-source", "RNR")}
-                >
-                  {layersVisibility["protected-areas-source"].RNR ? (
-                    <VisibilityIcon className="w-5 h-5 text-green-500" />
-                  ) : (
-                    <VisibilityOffIcon className="w-5 h-5 text-red-500" />
-                  )}
-                </IconButton>
-              </Box>
-
-              <Box
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  marginBottom: "3px",
-                  justifyContent: "space-between",
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center" }}>
-                  <svg width="24" height="24" style={{ flexShrink: 0 }}>
-                    <rect
-                      width="24"
-                      height="24"
-                      fill="#ff8400"
-                      stroke="#ff8400"
-                      strokeOpacity={1}
-                      strokeWidth={3}
-                      fillOpacity={0.15}
-                    />
-                  </svg>
-                  <span style={{ marginLeft: 10 }}>
-                    District franc fédéral Le Noirmont
-                  </span>
-                </div>
-                <IconButton
-                  onClick={() => toggleLayer("swiss-protected-areas-source")}
-                >
-                  {layersVisibility["swiss-protected-areas-source"] ? (
-                    <VisibilityIcon className="w-5 h-5 text-green-500" />
-                  ) : (
-                    <VisibilityOffIcon className="w-5 h-5 text-red-500" />
-                  )}
-                </IconButton>
               </Box>
 
               <Box
@@ -528,6 +459,109 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
 
                 <IconButton onClick={() => toggleLayer("zonages-zqfs-source")}>
                   {layersVisibility["zonages-zqfs-source"] ? (
+                    <VisibilityIcon className="w-5 h-5 text-green-500" />
+                  ) : (
+                    <VisibilityOffIcon className="w-5 h-5 text-red-500" />
+                  )}
+                </IconButton>
+              </Box>
+
+              <Box
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  marginBottom: "3px",
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center" }}>
+                  <svg width="24" height="24" style={{ flexShrink: 0 }}>
+                    <rect
+                      width="24"
+                      height="24"
+                      fill="#000000"
+                      stroke="#000000"
+                      strokeWidth={3}
+                      fillOpacity={0.2}
+                    />
+                  </svg>
+                  <span style={{ marginLeft: 10 }}>
+                    Réserves Naturelles Régionales
+                  </span>
+                </div>
+                <IconButton
+                  onClick={() => toggleLayer("protected-areas-source", "RNR")}
+                >
+                  {layersVisibility["protected-areas-source"].RNR ? (
+                    <VisibilityIcon className="w-5 h-5 text-green-500" />
+                  ) : (
+                    <VisibilityOffIcon className="w-5 h-5 text-red-500" />
+                  )}
+                </IconButton>
+              </Box>
+
+              <Box
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  marginBottom: "3px",
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center" }}>
+                  <svg width="24" height="24" style={{ flexShrink: 0 }}>
+                    <rect
+                      width="24"
+                      height="24"
+                      fill="#98FB98"
+                      stroke="#98FB98"
+                      strokeWidth={3}
+                      fillOpacity={0.6}
+                    />
+                  </svg>
+                  <span style={{ marginLeft: 10 }}>
+                    Espaces Naturels Sensibles
+                  </span>
+                </div>
+                <IconButton
+                  onClick={() => toggleLayer("protected-areas-source", "ENS")}
+                >
+                  {layersVisibility["protected-areas-source"].ENS ? (
+                    <VisibilityIcon className="w-5 h-5 text-green-500" />
+                  ) : (
+                    <VisibilityOffIcon className="w-5 h-5 text-red-500" />
+                  )}
+                </IconButton>
+              </Box>
+
+              <Box
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  marginBottom: "3px",
+                  justifyContent: "space-between",
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center" }}>
+                  <svg width="24" height="24" style={{ flexShrink: 0 }}>
+                    <rect
+                      width="24"
+                      height="24"
+                      fill="#ff8400"
+                      stroke="#ff8400"
+                      strokeOpacity={1}
+                      strokeWidth={3}
+                      fillOpacity={0.15}
+                    />
+                  </svg>
+                  <span style={{ marginLeft: 10 }}>
+                    District franc fédéral Le Noirmont
+                  </span>
+                </div>
+                <IconButton
+                  onClick={() => toggleLayer("swiss-protected-areas-source")}
+                >
+                  {layersVisibility["swiss-protected-areas-source"] ? (
                     <VisibilityIcon className="w-5 h-5 text-green-500" />
                   ) : (
                     <VisibilityOffIcon className="w-5 h-5 text-red-500" />

@@ -1,6 +1,7 @@
 import { ViewState } from "react-map-gl";
 
 export type LayersVisibility = {
+  "appb-core-zones-source": boolean;
   "zonages-zqfs-source": boolean;
   "protected-areas-source": {
     ENS: boolean;
