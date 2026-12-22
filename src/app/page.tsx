@@ -33,6 +33,8 @@ import { MultiStepFormPopup } from "@/app/components/MultiStepFormPopup";
 import {
   appbZonesBorderLayer,
   appbZonesLayer,
+  appbCoreZonesBorderLayer,
+  appbCoreZonesLayer,
   otherAppbZonesBorderLayer,
   otherAppbZonesLayer,
   solidPathsLayer,
@@ -46,6 +48,7 @@ import {
 } from "@/app/lib/styles/mapStyles";
 
 import APPB_DATA from "@/lib/data/geojson/appb_zones.json";
+import APPB_CORE_DATA from "@/lib/data/geojson/appb_fa_doubs_sites_coeur.json";
 import APPB_LOGO_DATA from "@/lib/data/geojson/appb_logo.json";
 import PROTECTED_AREAS_DATA from "@/lib/data/geojson/aires_protegees_fusion.json";
 import SWISS_PROTECTED_AREAS_DATA from "@/lib/data/geojson/dff_noirmont.json";
@@ -481,6 +484,16 @@ export default function MapPage() {
                 <Layer {...(appbZonesLayer as LayerProps)} />
                 <Layer {...(appbZonesBorderLayer as LayerProps)} />
               </Source>
+              {layersVisibility["appb-core-zones-source"] && (
+                <Source
+                  id="appb-core-zones-source"
+                  type="geojson"
+                  data={APPB_CORE_DATA as GeoJSON.FeatureCollection}
+                >
+                  <Layer {...(appbCoreZonesLayer as LayerProps)} />
+                  <Layer {...(appbCoreZonesBorderLayer as LayerProps)} />
+                </Source>
+              )}
               {layersVisibility["other-appb-source"] && (
                 <Source
                   id="other-appb-source"

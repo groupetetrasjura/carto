@@ -331,6 +331,40 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                 </div>
               </Box>
 
+              <Box
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  marginBottom: "3px",
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center" }}>
+                  <svg width="24" height="24" style={{ flexShrink: 0 }}>
+                    <rect
+                      width="24"
+                      height="24"
+                      fill="#009366"
+                      stroke="#009366"
+                      strokeWidth={3}
+                      fillOpacity={0.4}
+                    />
+                  </svg>
+                  <span style={{ marginLeft: 10 }}>
+                    {`Zones cœur de l'APPB Forêts d'altitude du Haut-Doubs`}
+                  </span>
+                </div>
+                <IconButton
+                  onClick={() => toggleLayer("appb-core-zones-source")}
+                >
+                  {layersVisibility["appb-core-zones-source"] ? (
+                    <VisibilityIcon className="w-5 h-5 text-green-500" />
+                  ) : (
+                    <VisibilityOffIcon className="w-5 h-5 text-red-500" />
+                  )}
+                </IconButton>
+              </Box>
+
               <Box>
                 <Box
                   style={{
@@ -345,10 +379,10 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                       <rect
                         width="24"
                         height="24"
-                        fill="#009366"
-                        stroke="#009366"
+                        fill="#004b35"
+                        stroke="#004b35"
                         strokeWidth={3}
-                        fillOpacity={0.4}
+                        fillOpacity={0.5}
                       />
                     </svg>
                     <span style={{ marginLeft: 10 }}>

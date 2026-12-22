@@ -17,6 +17,7 @@ export const initialMapStoreState = {
     },
   } as ViewState,
   layersVisibility: {
+    "appb-core-zones-source": true,
     "zonages-zqfs-source": false,
     "protected-areas-source": {
       ENS: false,

@@ -21,20 +21,41 @@ export const appbZonesBorderLayer: LineLayer = {
   },
 };
 
-export const otherAppbZonesLayer: FillLayer = {
-  id: "other-appb-zones-layer",
-  source: "other-appb-source",
+// Sites cœur de l'APPB « Forêts d'altitude » du Haut-Doubs
+// (reprend l'ancienne couleur des « Autres APPB »)
+export const appbCoreZonesLayer: FillLayer = {
+  id: "appb-core-zones-layer",
+  source: "appb-core-zones-source",
   type: "fill",
   paint: {
     "fill-color": "#009366",
     "fill-opacity": 0.4,
   },
 };
+export const appbCoreZonesBorderLayer: LineLayer = {
+  id: "appb-core-zones-border-layer",
+  type: "line",
+  paint: {
+    "line-color": "#009366",
+    "line-width": 1,
+  },
+};
+
+// « Autres APPB » : vert très foncé
+export const otherAppbZonesLayer: FillLayer = {
+  id: "other-appb-zones-layer",
+  source: "other-appb-source",
+  type: "fill",
+  paint: {
+    "fill-color": "#0B3D2E",
+    "fill-opacity": 0.5,
+  },
+};
 export const otherAppbZonesBorderLayer: LineLayer = {
   id: "other-appb-zones-border-layer",
   type: "line",
   paint: {
-    "line-color": "#009366",
+    "line-color": "#0B3D2E",
     "line-width": 1,
   },
 };
