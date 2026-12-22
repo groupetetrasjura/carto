@@ -403,6 +403,73 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                 style={{
                   display: "flex",
                   alignItems: "center",
+                  marginBottom: "3px",
+                  justifyContent: "space-between",
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center" }}>
+                  <svg width="24" height="24" style={{ flexShrink: 0 }}>
+                    <rect
+                      width="24"
+                      height="24"
+                      fill="#4b0092"
+                      stroke="#4b0092"
+                      strokeWidth={3}
+                      fillOpacity={0.15}
+                    />
+                  </svg>
+                  <span style={{ marginLeft: 10 }}>
+                    Réserve Naturelle Nationale de la Haute-Chaîne du Jura
+                  </span>
+                </div>
+                <Box style={{ alignSelf: "flex-end" }}>
+                  <IconButton
+                    onClick={() => toggleLayer("protected-areas-source", "RNN")}
+                  >
+                    {layersVisibility["protected-areas-source"].RNN ? (
+                      <VisibilityIcon className="w-5 h-5 text-green-500" />
+                    ) : (
+                      <VisibilityOffIcon className="w-5 h-5 text-red-500" />
+                    )}
+                  </IconButton>
+                </Box>
+              </Box>
+
+              <Box
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  marginBottom: "3px",
+                }}
+              >
+                <svg width="24" height="24" style={{ flexShrink: 0 }}>
+                  <rect
+                    width="24"
+                    height="24"
+                    fill="#4b0092"
+                    stroke="#4b0092"
+                    fillOpacity={0.4}
+                    strokeWidth={3}
+                  />
+                </svg>
+                <span style={{ marginLeft: 10 }}>
+                  Zones de Quiétude de la Faune Sauvage
+                </span>
+
+                <IconButton onClick={() => toggleLayer("zonages-zqfs-source")}>
+                  {layersVisibility["zonages-zqfs-source"] ? (
+                    <VisibilityIcon className="w-5 h-5 text-green-500" />
+                  ) : (
+                    <VisibilityOffIcon className="w-5 h-5 text-red-500" />
+                  )}
+                </IconButton>
+              </Box>
+
+              <Box
+                style={{
+                  display: "flex",
+                  alignItems: "center",
                   justifyContent: "space-between",
                   marginBottom: "3px",
                 }}
@@ -495,73 +562,6 @@ export const Legend = ({ setSnackbarMessage, top }: LegendProps) => {
                   onClick={() => toggleLayer("swiss-protected-areas-source")}
                 >
                   {layersVisibility["swiss-protected-areas-source"] ? (
-                    <VisibilityIcon className="w-5 h-5 text-green-500" />
-                  ) : (
-                    <VisibilityOffIcon className="w-5 h-5 text-red-500" />
-                  )}
-                </IconButton>
-              </Box>
-
-              <Box
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  marginBottom: "3px",
-                  justifyContent: "space-between",
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center" }}>
-                  <svg width="24" height="24" style={{ flexShrink: 0 }}>
-                    <rect
-                      width="24"
-                      height="24"
-                      fill="#4b0092"
-                      stroke="#4b0092"
-                      strokeWidth={3}
-                      fillOpacity={0.15}
-                    />
-                  </svg>
-                  <span style={{ marginLeft: 10 }}>
-                    Réserve Naturelle Nationale de la Haute-Chaîne du Jura
-                  </span>
-                </div>
-                <Box style={{ alignSelf: "flex-end" }}>
-                  <IconButton
-                    onClick={() => toggleLayer("protected-areas-source", "RNN")}
-                  >
-                    {layersVisibility["protected-areas-source"].RNN ? (
-                      <VisibilityIcon className="w-5 h-5 text-green-500" />
-                    ) : (
-                      <VisibilityOffIcon className="w-5 h-5 text-red-500" />
-                    )}
-                  </IconButton>
-                </Box>
-              </Box>
-
-              <Box
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "space-between",
-                  marginBottom: "3px",
-                }}
-              >
-                <svg width="24" height="24" style={{ flexShrink: 0 }}>
-                  <rect
-                    width="24"
-                    height="24"
-                    fill="#4b0092"
-                    stroke="#4b0092"
-                    fillOpacity={0.4}
-                    strokeWidth={3}
-                  />
-                </svg>
-                <span style={{ marginLeft: 10 }}>
-                  Zones de Quiétude de la Faune Sauvage
-                </span>
-
-                <IconButton onClick={() => toggleLayer("zonages-zqfs-source")}>
-                  {layersVisibility["zonages-zqfs-source"] ? (
                     <VisibilityIcon className="w-5 h-5 text-green-500" />
                   ) : (
                     <VisibilityOffIcon className="w-5 h-5 text-red-500" />
